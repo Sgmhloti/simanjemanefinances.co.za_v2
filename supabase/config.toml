@@ -1,0 +1,10 @@
+project_id = "hppwgpmoqwcenfofphcm"
+
+[functions.send-application-email]
+verify_jwt = true
+
+[functions.check-kyc-compliance]
+verify_jwt = true
+
+[functions.send-kyc-reminder]
+verify_jwt = true

@@ -1,0 +1,67 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 0%; /* Black */
+    --foreground: 43 66% 47%; /* Gold */
+
+    --card: 0 0% 0%; /* Black */
+    --card-foreground: 43 66% 47%; /* Gold */
+
+    --popover: 0 0% 0%; /* Black */
+    --popover-foreground: 43 66% 47%; /* Gold */
+
+    --primary: 43 66% 47%; /* Gold */
+    --primary-foreground: 0 0% 0%; /* Black */
+
+    --secondary: 30 20% 20%; /* Dark Brown */
+    --secondary-foreground: 43 66% 47%; /* Gold */
+
+    --muted: 0 0% 10%; /* Very Dark Gray */
+    --muted-foreground: 43 66% 47%; /* Gold */
+
+    --accent: 30 20% 20%; /* Dark Brown */
+    --accent-foreground: 43 66% 47%; /* Gold */
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 43 66% 47%; /* Gold */
+    --input: 43 66% 47%; /* Gold */
+    --ring: 43 66% 47%; /* Gold */
+
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 0 0% 0%; /* Black */
+    --foreground: 43 66% 47%; /* Gold */
+
+    /* Similar to light mode, but can be slightly adjusted if needed */
+    --card: 0 0% 0%;
+    --card-foreground: 43 66% 47%;
+    --popover: 0 0% 0%;
+    --popover-foreground: 43 66% 47%;
+    --primary: 43 66% 47%;
+    --primary-foreground: 0 0% 0%;
+    --secondary: 30 20% 20%;
+    --secondary-foreground: 43 66% 47%;
+    --muted: 0 0% 10%;
+    --muted-foreground: 43 66% 47%;
+    --accent: 30 20% 20%;
+    --accent-foreground: 43 66% 47%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
